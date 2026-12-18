@@ -43,14 +43,17 @@ Three mixtures are included, ST50 with steel fibers at 29.6 kg/m³, PP12 with po
 ### 6. Data dictionary
 - Units, column meanings, sign convention and gauge lengths of every file
 
-## Model access (MCP server and API)
+## Model access (website, MCP server and API)
 
-The multilinear moment-curvature model used in this work can be run through the hosted Lab Brain service of the Mobasher group.
+The multilinear moment-curvature model used in this work is the public package hrc-moment-curvature-py of Research Diffusion, the hosted model service of the Mobasher group. The package returns the closed-form moment-curvature relationship of a hybrid reinforced concrete section with multilinear tension and compression laws and any number of reinforcement bar layers.
 
+- Website, https://www.research-diffusion.com/run.html
 - MCP server, https://www.research-diffusion.com/mcp
 - API, https://www.research-diffusion.com/api/
 
-Access requires an API key. Keys are issued on request by email to cpleesud@asu.edu.
+![Public packages of Research Diffusion, including the multilinear moment-curvature model hrc-moment-curvature-py](images/research_diffusion_public_models.png)
+
+Access to the MCP server and the API requires an API key. Keys are issued on request by email to cpleesud@asu.edu.
 
 ## DOI
 
