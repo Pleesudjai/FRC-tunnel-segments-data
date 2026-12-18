@@ -1,0 +1,24 @@
+{
+ "case_key": "Abbas_SFRC",
+ "study": "S. Abbas, A.M. Soliman, M.L. Nehdi, Mechanical performance of RC and SFRC precast tunnel lining segments: A case study, ACI Materials Journal 111(5) (2014) 501-510, doi:10.14359/51687101",
+ "case": "SFRC",
+ "section": {
+  "b_mm": 1500.0,
+  "h_mm": 235.0
+ },
+ "segment": {
+  "internal_diameter_mm": null,
+  "thickness_mm": null
+ },
+ "test": {
+  "span_mm": 3000.0,
+  "loading_in_model": "three_point",
+  "load_application": "load cell actuator 1500 kN through a waffle tree loading frame on a rubber bearing pad at midspan",
+  "load_across_width": "line, 1 contact(s)",
+  "supports": "simply supported on a reaction frame"
+ },
+ "localization_length_Lp_mm": [
+  235.0
+ ],
+ "reinforcement": []
+}

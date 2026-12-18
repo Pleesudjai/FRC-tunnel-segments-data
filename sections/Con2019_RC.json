@@ -1,0 +1,58 @@
+{
+ "case_key": "Con2019_RC",
+ "study": "A. Conforti, I. Trabucchi, G. Tiberti, G.A. Plizzari, A. Caratelli, A. Meda, Precast tunnel segments for metro tunnel lining: A hybrid reinforcement solution using macro-synthetic fibers, Engineering Structures 199 (2019) 109628, doi:10.1016/j.engstruct.2019.109628",
+ "case": "RC",
+ "section": {
+  "b_mm": 1420.0,
+  "h_mm": 300.0
+ },
+ "segment": {
+  "internal_diameter_mm": 5800.0,
+  "thickness_mm": 300
+ },
+ "test": {
+  "span_mm": 2000.0,
+  "loading_in_model": "three_point",
+  "load_application": "hydraulic jack 1000 kN through a statically determined distribution onto four steel plates",
+  "load_across_width": "discrete plates, 4 contact(s)",
+  "supports": "two supports continuous on the entire segment width"
+ },
+ "localization_length_Lp_mm": [
+  300.0
+ ],
+ "reinforcement": [
+  {
+   "layer": 1,
+   "position": "bottom (tension)",
+   "depth_from_top_mm": 255.0,
+   "alpha_d_over_h": 0.85,
+   "rho_As_over_bh": 0.001843657661,
+   "bar_count_reported": 10,
+   "bar_diameter_mm": 10.0,
+   "bar_material": "steel",
+   "bar_designation": "10 x 10 mm",
+   "bar_count_implied_by_model_rho": 10.0
+  },
+  {
+   "layer": 2,
+   "position": "top",
+   "depth_from_top_mm": 45.0,
+   "alpha_d_over_h": 0.15,
+   "rho_As_over_bh": 0.001843657661,
+   "bar_count_reported": 10,
+   "bar_diameter_mm": 10.0,
+   "bar_material": "steel",
+   "bar_designation": "10 x 10 mm",
+   "bar_count_implied_by_model_rho": 10.0
+  }
+ ],
+ "source_reported": {
+  "fc_MPa": 42.5,
+  "fc_basis": "cylinder",
+  "fiber_material": null,
+  "fiber_dosage_kg_m3": null,
+  "Vf_percent": null,
+  "rho_reported_percent": 0.184,
+  "rho_model_percent": 0.184
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "case_key": "Con2017_PFRC",
+ "study": "A. Conforti, G. Tiberti, G.A. Plizzari, A. Caratelli, A. Meda, Precast tunnel segments reinforced by macro-synthetic fibers, Tunnelling and Underground Space Technology 63 (2017) 1-11, doi:10.1016/j.tust.2016.12.005",
+ "case": "PFRC",
+ "section": {
+  "b_mm": 1200.0,
+  "h_mm": 250.0
+ },
+ "segment": {
+  "internal_diameter_mm": 3200.0,
+  "thickness_mm": 250
+ },
+ "test": {
+  "span_mm": 1200.0,
+  "loading_in_model": "three_point",
+  "load_application": "electro-mechanical screw jack 1000 kN onto 1+1 steel plates",
+  "load_across_width": "discrete plates, 2 contact(s)",
+  "supports": "two supports continuous on the entire segment width"
+ },
+ "localization_length_Lp_mm": [
+  125.0,
+  200.0
+ ],
+ "reinforcement": [],
+ "source_reported": {
+  "fc_MPa": 49.9,
+  "fc_basis": "cylinder",
+  "fiber_material": "PP",
+  "fiber_dosage_kg_m3": 10.0,
+  "Vf_percent": 1.1,
+  "rho_reported_percent": 0.0,
+  "rho_model_percent": 0.0
+ }
+}

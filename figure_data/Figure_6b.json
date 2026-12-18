@@ -1,0 +1,380 @@
+{
+ "figure": "Figure 6",
+ "panel": "b",
+ "title": "DIC strain fields with the crack opening profile at the three states",
+ "states": [
+  {
+   "segment": "ST50A-N3",
+   "point": "1'",
+   "image": 513,
+   "load_kN": 159.23,
+   "w_95mm_mm": 0.194,
+   "w_beam_150mm_mm": 0.151,
+   "Lp_smeared_mm": 192.5,
+   "crack_opening_profile": {
+    "height_above_bottom_mm": [
+     5.0,
+     15.0,
+     25.0,
+     35.0,
+     50.0,
+     65.0,
+     80.0,
+     100.0,
+     120.0,
+     140.0,
+     160.0,
+     175.0
+    ],
+    "w_mm": [
+     0.1938245780939667,
+     0.1696304385276192,
+     0.1648616521812442,
+     0.1541592451866762,
+     0.1322935175425357,
+     0.1201116358029281,
+     0.1003407733232961,
+     0.0719937814353102,
+     0.0412883065499443,
+     0.0221243824470889,
+     0.0040429974380771,
+     -0.0106220781635784
+    ]
+   },
+   "strain_field_file": "full_scale_segments/dic/strain_fields/FS_ST50_N3_point1prime_stage513.csv",
+   "field_quantity": "exx, Green-Lagrange, 15 mm radius window"
+  },
+  {
+   "segment": "ST50A-N3",
+   "point": "1",
+   "image": 515,
+   "load_kN": 137.21,
+   "w_95mm_mm": 0.511,
+   "w_beam_150mm_mm": 0.151,
+   "Lp_smeared_mm": 507.5,
+   "crack_opening_profile": {
+    "height_above_bottom_mm": [
+     5.0,
+     15.0,
+     25.0,
+     35.0,
+     50.0,
+     65.0,
+     80.0,
+     100.0,
+     120.0,
+     140.0,
+     160.0,
+     175.0
+    ],
+    "w_mm": [
+     0.510923057259987,
+     0.4825541103376167,
+     0.454694893333027,
+     0.4169748028222528,
+     0.3616765977486835,
+     0.3191406628382509,
+     0.2724531733534547,
+     0.2079682466862209,
+     0.1310966157465003,
+     0.0806817426046251,
+     0.0200369614141777,
+     -0.0195532232682609
+    ]
+   },
+   "strain_field_file": "full_scale_segments/dic/strain_fields/FS_ST50_N3_point1_stage515.csv",
+   "field_quantity": "exx, Green-Lagrange, 15 mm radius window"
+  },
+  {
+   "segment": "ST50A-N3",
+   "point": "2",
+   "image": 530,
+   "load_kN": 116.99,
+   "w_95mm_mm": 2.36,
+   "w_beam_150mm_mm": 2.75,
+   "Lp_smeared_mm": 128.7,
+   "crack_opening_profile": {
+    "height_above_bottom_mm": [
+     5.0,
+     15.0,
+     25.0,
+     35.0,
+     50.0,
+     65.0,
+     80.0,
+     100.0,
+     120.0,
+     140.0,
+     160.0,
+     175.0
+    ],
+    "w_mm": [
+     2.3599750352715034,
+     2.225506452560893,
+     2.0988513383414045,
+     1.9615686342846173,
+     1.7399085047142648,
+     1.5458047774303338,
+     1.3463808944951126,
+     1.0573218562442293,
+     0.7637084451009315,
+     0.5147599129777518,
+     0.2299824476822607,
+     0.0486490920730489
+    ]
+   },
+   "strain_field_file": "full_scale_segments/dic/strain_fields/FS_ST50_N3_point2_stage530.csv",
+   "field_quantity": "exx, Green-Lagrange, 15 mm radius window"
+  },
+  {
+   "segment": "PP14-N4",
+   "point": "1'",
+   "image": 649,
+   "load_kN": 142.06,
+   "w_95mm_mm": 0.33,
+   "w_beam_150mm_mm": 0.261,
+   "Lp_smeared_mm": 189.8,
+   "crack_opening_profile": {
+    "height_above_bottom_mm": [
+     5.0,
+     15.0,
+     25.0,
+     35.0,
+     50.0,
+     65.0,
+     80.0,
+     100.0,
+     120.0,
+     140.0,
+     160.0,
+     175.0
+    ],
+    "w_mm": [
+     0.3302768474110991,
+     0.3163914988788292,
+     0.2883056587459407,
+     0.2702880622034627,
+     0.233299193537789,
+     0.1932910886780803,
+     0.1634986264715507,
+     0.1150858774426524,
+     0.0707249529463212,
+     0.0338220269548656,
+     -0.0080139081792935,
+     -0.0259825165230864
+    ]
+   },
+   "strain_field_file": "full_scale_segments/dic/strain_fields/FS_PP14_N4_point1prime_stage649.csv",
+   "field_quantity": "exx, Green-Lagrange, 15 mm radius window"
+  },
+  {
+   "segment": "PP14-N4",
+   "point": "1",
+   "image": 650,
+   "load_kN": 113.96,
+   "w_95mm_mm": 0.493,
+   "w_beam_150mm_mm": 0.261,
+   "Lp_smeared_mm": 283.2,
+   "crack_opening_profile": {
+    "height_above_bottom_mm": [
+     5.0,
+     15.0,
+     25.0,
+     35.0,
+     50.0,
+     65.0,
+     80.0,
+     100.0,
+     120.0,
+     140.0,
+     160.0,
+     175.0
+    ],
+    "w_mm": [
+     0.4927077523258703,
+     0.4750011359008397,
+     0.432195030513796,
+     0.4036175348764317,
+     0.3530506881832735,
+     0.2980169181938521,
+     0.253234789790568,
+     0.1800735238719539,
+     0.1246182212489941,
+     0.0562293894548844,
+     0.0069568556734225,
+     -0.0281877379141803
+    ]
+   },
+   "strain_field_file": "full_scale_segments/dic/strain_fields/FS_PP14_N4_point1_stage650.csv",
+   "field_quantity": "exx, Green-Lagrange, 15 mm radius window"
+  },
+  {
+   "segment": "PP14-N4",
+   "point": "2",
+   "image": 680,
+   "load_kN": 151.29,
+   "w_95mm_mm": 2.272,
+   "w_beam_150mm_mm": 3.763,
+   "Lp_smeared_mm": 90.6,
+   "crack_opening_profile": {
+    "height_above_bottom_mm": [
+     5.0,
+     15.0,
+     25.0,
+     35.0,
+     50.0,
+     65.0,
+     80.0,
+     100.0,
+     120.0,
+     140.0,
+     160.0,
+     175.0
+    ],
+    "w_mm": [
+     2.272103698711007,
+     2.358452380983323,
+     2.280257968926861,
+     2.141358822156846,
+     1.8993114618640448,
+     1.6339779151801253,
+     1.4219533577539494,
+     1.0872803758382332,
+     0.7812585756493178,
+     0.4830354977984683,
+     0.161558947874937,
+     0.0058669472300749
+    ]
+   },
+   "strain_field_file": "full_scale_segments/dic/strain_fields/FS_PP14_N4_point2_stage680.csv",
+   "field_quantity": "exx, Green-Lagrange, 15 mm radius window"
+  },
+  {
+   "segment": "PP12-N4",
+   "point": "1'",
+   "image": 334,
+   "load_kN": 143.23,
+   "w_95mm_mm": 0.937,
+   "w_beam_150mm_mm": 0.36,
+   "Lp_smeared_mm": 390.6,
+   "crack_opening_profile": {
+    "height_above_bottom_mm": [
+     5.0,
+     15.0,
+     25.0,
+     35.0,
+     50.0,
+     65.0,
+     80.0,
+     100.0,
+     120.0,
+     140.0,
+     160.0,
+     175.0
+    ],
+    "w_mm": [
+     0.937458085033498,
+     0.8781509481546976,
+     0.8457721585949542,
+     0.7500524254869987,
+     0.6596935447691692,
+     0.567485277746357,
+     0.4568447173083569,
+     0.3521477957412315,
+     0.2343408188834104,
+     0.156095338287173,
+     0.0871451554434941,
+     0.0662647608903768
+    ]
+   },
+   "strain_field_file": "full_scale_segments/dic/strain_fields/FS_PP12_N4_point1prime_stage334.csv",
+   "field_quantity": "exx, Green-Lagrange, 15 mm radius window"
+  },
+  {
+   "segment": "PP12-N4",
+   "point": "1",
+   "image": 336,
+   "load_kN": 74.91,
+   "w_95mm_mm": 1.223,
+   "w_beam_150mm_mm": 0.36,
+   "Lp_smeared_mm": 509.6,
+   "crack_opening_profile": {
+    "height_above_bottom_mm": [
+     5.0,
+     15.0,
+     25.0,
+     35.0,
+     50.0,
+     65.0,
+     80.0,
+     100.0,
+     120.0,
+     140.0,
+     160.0,
+     175.0
+    ],
+    "w_mm": [
+     1.2229417217295548,
+     1.1675575499938873,
+     1.0941339740708855,
+     1.0165225605298644,
+     0.9048409471254786,
+     0.7817475847012929,
+     0.6330911701160176,
+     0.506279794705506,
+     0.359125927338809,
+     0.2108174930117172,
+     0.0921491357006658,
+     0.0564689502568569
+    ]
+   },
+   "strain_field_file": "full_scale_segments/dic/strain_fields/FS_PP12_N4_point1_stage336.csv",
+   "field_quantity": "exx, Green-Lagrange, 15 mm radius window"
+  },
+  {
+   "segment": "PP12-N4",
+   "point": "2",
+   "image": 346,
+   "load_kN": 88.28,
+   "w_95mm_mm": 2.416,
+   "w_beam_150mm_mm": 3.796,
+   "Lp_smeared_mm": 95.5,
+   "crack_opening_profile": {
+    "height_above_bottom_mm": [
+     5.0,
+     15.0,
+     25.0,
+     35.0,
+     50.0,
+     65.0,
+     80.0,
+     100.0,
+     120.0,
+     140.0,
+     160.0,
+     175.0
+    ],
+    "w_mm": [
+     2.4159887581770505,
+     2.303794493002343,
+     2.16456963024703,
+     2.0178719094075035,
+     1.797371891472224,
+     1.5554703318515095,
+     1.289690386884601,
+     1.03971243003474,
+     0.7518161632759472,
+     0.4744501950971767,
+     0.2009112710409653,
+     0.0948757533265336
+    ]
+   },
+   "strain_field_file": "full_scale_segments/dic/strain_fields/FS_PP12_N4_point2_stage346.csv",
+   "field_quantity": "exx, Green-Lagrange, 15 mm radius window"
+  }
+ ],
+ "source": "Patel et al. (2023) test program of the authors; D. Patel, C. Pleesudjai, V. Bui, P. Pridemore, S. Schaef, B. Mobasher, Mechanical response of precast tunnel segments with steel and synthetic macro-fibers, Cement and Concrete Composites 144 (2023) 105303, doi:10.1016/j.cemconcomp.2023.105303",
+ "notes": [
+  "The panel images are color maps of exx of the strain_field_file on the specimen photograph; the profile is the opening between two point clusters 95 mm apart at each height."
+ ]
+}

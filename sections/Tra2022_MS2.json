@@ -1,0 +1,33 @@
+{
+ "case_key": "Tra2022_MS2",
+ "study": "I. Trabucchi, A. Mudadu, G. Tiberti, A. Conforti, G. Plizzari, R. Winterberg, Structural behavior of precast tunnel segments reinforced by macro-synthetic fibers during temporary loading phases, in: Fibre Reinforced Concrete: Improvements and Innovations II, BEFIB 2021, RILEM Bookseries vol. 36, Springer, Cham, 2022, pp. 714-726, doi:10.1007/978-3-030-83719-8_61",
+ "case": "MSFRC-B2",
+ "section": {
+  "b_mm": 1100.0,
+  "h_mm": 200.0
+ },
+ "segment": {
+  "internal_diameter_mm": 3500.0,
+  "thickness_mm": 200
+ },
+ "test": {
+  "span_mm": 1600.0,
+  "loading_in_model": "three_point",
+  "load_application": "electro-mechanical actuator 500 kN through a stiff steel girder onto two steel plates",
+  "load_across_width": "discrete plates, 2 contact(s)",
+  "supports": "two supports continuous on the entire segment width"
+ },
+ "localization_length_Lp_mm": [
+  200.0
+ ],
+ "reinforcement": [],
+ "source_reported": {
+  "fc_MPa": null,
+  "fc_basis": null,
+  "fiber_material": "PP",
+  "fiber_dosage_kg_m3": null,
+  "Vf_percent": null,
+  "rho_reported_percent": 0.0,
+  "rho_model_percent": 0.0
+ }
+}

@@ -1,0 +1,15 @@
+# Marked loading states of the full-scale segments imaged by DIC.
+# point 1' = first-peak image, 1 = image at the bottom of the first load drop, 2 = second equal-strain state;
+# load_kN = load at the image; w_mm = segment crack opening over the 95 mm end-point gauge, mm;
+# w_beam_mm = opening of the C1609 prism at its matched state over 150 mm, mm;
+# Lp_smeared_mm = 150 x w_mm / w_beam_mm, length that gives the segment the prism bottom strain, mm.
+panel,point,stage,load_kN,w_mm,w_beam_mm,Lp_smeared_mm
+ST50A-N3,1',513,159.23,0.194,0.151,192.5
+ST50A-N3,1,515,137.21,0.511,0.151,507.5
+ST50A-N3,2,530,116.99,2.36,2.75,128.7
+PP14-N4,1',649,142.06,0.33,0.261,189.8
+PP14-N4,1,650,113.96,0.493,0.261,283.2
+PP14-N4,2,680,151.29,2.272,3.763,90.6
+PP12-N4,1',334,143.23,0.937,0.36,390.6
+PP12-N4,1,336,74.91,1.223,0.36,509.6
+PP12-N4,2,346,88.28,2.416,3.796,95.5

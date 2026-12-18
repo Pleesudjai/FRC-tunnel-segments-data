@@ -10,9 +10,18 @@ Contact, Chidchanok Pleesudjai, cpleesud@asu.edu
 
 ## Status
 
-The data will be available in this repository after the paper is accepted.
+The data are available in this repository. The units and columns of every file are given in DATA_DICTIONARY.md.
 
-## Data to be provided
+## Data provided
+
+| Folder | Content |
+|---|---|
+| beams_ASTM_C1609 | Item 1 |
+| full_scale_segments | Item 2 |
+| inverse_analysis | Item 3 |
+| figure_data | Item 4 |
+| validation_cases_parameters.csv, sections | Item 5 |
+| DATA_DICTIONARY.md | Item 6 |
 
 The data cover the experimental program of the authors on precast tunnel segments with steel and macro-synthetic polypropylene fibers, reported by Patel et al. (2023), https://doi.org/10.1016/j.cemconcomp.2023.105303.
 Three mixtures are included, ST50 with steel fibers at 29.6 kg/m³, PP12 with polypropylene fibers at 7.1 kg/m³ and PP14 with polypropylene fibers at 8.3 kg/m³.
@@ -22,7 +31,7 @@ Three mixtures are included, ST50 with steel fibers at 29.6 kg/m³, PP12 with po
 - Digital image correlation (DIC) Lagrangian strain fields εxx at the marked loading states
 - Crack width computed from the DIC strain field
 
-### 2. Full-scale segment tests, three-point bending over a 990 mm span
+### 2. Full-scale segment tests, three-point bending over a 990 mm span, three segments per mixture
 - Segment geometry, 1220 x 1270 x 190 mm
 - Load-deflection records from the LVDTs at midspan
 - Crack opening records from the string sensors
@@ -59,7 +68,7 @@ Access to the MCP server and the API requires an API key. Keys are issued on req
 
 ## DOI
 
-A permanent DOI for this dataset will be issued through Zenodo when the data are released.
+A permanent DOI for this dataset will be issued through Zenodo.
 
 ## License
 

@@ -1,0 +1,58 @@
+{
+ "case_key": "Tra2022_RC",
+ "study": "I. Trabucchi, A. Mudadu, G. Tiberti, A. Conforti, G. Plizzari, R. Winterberg, Structural behavior of precast tunnel segments reinforced by macro-synthetic fibers during temporary loading phases, in: Fibre Reinforced Concrete: Improvements and Innovations II, BEFIB 2021, RILEM Bookseries vol. 36, Springer, Cham, 2022, pp. 714-726, doi:10.1007/978-3-030-83719-8_61",
+ "case": "RC-B",
+ "section": {
+  "b_mm": 1100.0,
+  "h_mm": 200.0
+ },
+ "segment": {
+  "internal_diameter_mm": 3500.0,
+  "thickness_mm": 200
+ },
+ "test": {
+  "span_mm": 1600.0,
+  "loading_in_model": "three_point",
+  "load_application": "electro-mechanical actuator 500 kN through a stiff steel girder onto two steel plates",
+  "load_across_width": "discrete plates, 2 contact(s)",
+  "supports": "two supports continuous on the entire segment width"
+ },
+ "localization_length_Lp_mm": [
+  200.0
+ ],
+ "reinforcement": [
+  {
+   "layer": 1,
+   "position": "bottom (tension)",
+   "depth_from_top_mm": 161.0,
+   "alpha_d_over_h": 0.805,
+   "rho_As_over_bh": 0.001827835726,
+   "bar_count_reported": 8,
+   "bar_diameter_mm": 8.0,
+   "bar_material": "steel",
+   "bar_designation": "8 x 8 mm",
+   "bar_count_implied_by_model_rho": 8.0
+  },
+  {
+   "layer": 2,
+   "position": "top",
+   "depth_from_top_mm": 39.0,
+   "alpha_d_over_h": 0.195,
+   "rho_As_over_bh": 0.001827835726,
+   "bar_count_reported": 8,
+   "bar_diameter_mm": 8.0,
+   "bar_material": "steel",
+   "bar_designation": "8 x 8 mm",
+   "bar_count_implied_by_model_rho": 8.0
+  }
+ ],
+ "source_reported": {
+  "fc_MPa": 61.5,
+  "fc_basis": "cube",
+  "fiber_material": null,
+  "fiber_dosage_kg_m3": null,
+  "Vf_percent": null,
+  "rho_reported_percent": 0.183,
+  "rho_model_percent": 0.183
+ }
+}

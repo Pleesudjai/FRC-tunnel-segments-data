@@ -1,0 +1,33 @@
+{
+ "case_key": "Car2012_C",
+ "study": "A. Caratelli, A. Meda, Z. Rinaldi, Design according to MC2010 of a fibre-reinforced concrete tunnel in Monte Lirio, Panama, Structural Concrete 13(3) (2012) 166-173, doi:10.1002/suco.201100034",
+ "case": "fiber C",
+ "section": {
+  "b_mm": 1200.0,
+  "h_mm": 250.0
+ },
+ "segment": {
+  "internal_diameter_mm": 3200.0,
+  "thickness_mm": 250
+ },
+ "test": {
+  "span_mm": 1200.0,
+  "loading_in_model": "three_point",
+  "load_application": "electromechanical jack 1000 kN through a beam system",
+  "load_across_width": "discrete plates, 2 contact(s)",
+  "supports": "hinge supports"
+ },
+ "localization_length_Lp_mm": [
+  250.0
+ ],
+ "reinforcement": [],
+ "source_reported": {
+  "fc_MPa": 35.0,
+  "fc_basis": "cylinder",
+  "fiber_material": "steel",
+  "fiber_dosage_kg_m3": 40.0,
+  "Vf_percent": null,
+  "rho_reported_percent": 0.0,
+  "rho_model_percent": 0.0
+ }
+}

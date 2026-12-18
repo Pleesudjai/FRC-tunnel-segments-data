@@ -1,0 +1,12 @@
+# Marked loading states of the ASTM C1609 prisms (specimen A of each mixture) imaged by DIC.
+# point 1 = first image after cracking at the equal-strain match with the segment, point 2 = second matched state;
+# load_kN, defl_mm = load and deflection at the image; crack_s_mm = crack position along the face, mm;
+# w_end_mm = crack opening between two point clusters 150 mm apart (gauge_mm) centred on the crack, 5 mm above the bottom face, mm;
+# eps_smeared = w_end_mm / gauge_mm; n_left, n_right = DIC points in each cluster; outliers_dropped = points removed by the out-of-plane filter.
+beam,point,stage,load_kN,defl_mm,crack_s_mm,s_mid_mm,gauge_mm,w_end_mm,eps_smeared,n_left,n_right,outliers_dropped
+ST50-A,1,175,31.23,0.15,-45.7,-4,150,0.151,0.00101,20,20,1
+ST50-A,2,383,33.33,1.937,-30.2,-4,150,2.75,0.01833,20,20,1
+PP12-A,1,259,14.5,0.29,-28.6,-6,150,0.36,0.0024,20,20,0
+PP12-A,2,417,24.08,3.364,-28.6,-6,150,3.796,0.02531,19,20,0
+PP14-A,1,209,20.08,0.219,-17.8,-2.8,150,0.261,0.00174,18,25,0
+PP14-A,2,413,36.3,2.862,-14.7,-2.8,150,3.763,0.02509,19,25,0

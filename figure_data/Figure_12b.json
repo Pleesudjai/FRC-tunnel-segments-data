@@ -1,0 +1,175 @@
+{
+ "figure": "Figure 12",
+ "panel": "b",
+ "title": "Cross section with the bar chords and closed links",
+ "sections": [
+  {
+   "case_key": "Con2019_HYB",
+   "study": "A. Conforti, I. Trabucchi, G. Tiberti, G.A. Plizzari, A. Caratelli, A. Meda, Precast tunnel segments for metro tunnel lining: A hybrid reinforcement solution using macro-synthetic fibers, Engineering Structures 199 (2019) 109628, doi:10.1016/j.engstruct.2019.109628",
+   "case": "hybrid, with rebar",
+   "section": {
+    "b_mm": 1420.0,
+    "h_mm": 300.0
+   },
+   "segment": {
+    "internal_diameter_mm": 5800.0,
+    "thickness_mm": 300
+   },
+   "test": {
+    "span_mm": 2000.0,
+    "loading_in_model": "three_point",
+    "load_application": "hydraulic jack 1000 kN through a statically determined distribution onto four steel plates",
+    "load_across_width": "discrete plates, 4 contact(s)",
+    "supports": "two supports continuous on the entire segment width"
+   },
+   "localization_length_Lp_mm": [
+    150.0,
+    300.0
+   ],
+   "reinforcement": [
+    {
+     "layer": 1,
+     "position": "bottom (tension)",
+     "depth_from_top_mm": 255.0,
+     "alpha_d_over_h": 0.85,
+     "rho_As_over_bh": 0.001106194596,
+     "bar_count_reported": 6,
+     "bar_diameter_mm": 10.0,
+     "bar_material": "steel",
+     "bar_designation": "6 x 10 mm",
+     "bar_count_implied_by_model_rho": 6.0
+    },
+    {
+     "layer": 2,
+     "position": "top",
+     "depth_from_top_mm": 45.0,
+     "alpha_d_over_h": 0.15,
+     "rho_As_over_bh": 0.001106194596,
+     "bar_count_reported": 6,
+     "bar_diameter_mm": 10.0,
+     "bar_material": "steel",
+     "bar_designation": "6 x 10 mm",
+     "bar_count_implied_by_model_rho": 6.0
+    }
+   ],
+   "drawing": {
+    "bar_x_centres_from_left_edge_mm": [
+     50,
+     150,
+     250,
+     1170,
+     1270,
+     1370
+    ],
+    "bar_centre_from_each_face_mm": 45,
+    "bar_diameter_mm": 10,
+    "stirrup_diameter_mm": 8,
+    "closed_links_enclose_bar_columns": [
+     [
+      0,
+      2
+     ],
+     [
+      3,
+      5
+     ]
+    ],
+    "stirrup_spacing_mm": 200,
+    "note": "bar centres as drawn in the source paper; the model places the layers at depth_from_top_mm"
+   },
+   "source_reported": {
+    "fc_MPa": 43.0,
+    "fc_basis": "cylinder",
+    "fiber_material": "PP",
+    "fiber_dosage_kg_m3": 10.0,
+    "Vf_percent": 1.1,
+    "rho_reported_percent": 0.111,
+    "rho_model_percent": 0.111
+   }
+  },
+  {
+   "case_key": "Tra2022_HB1",
+   "study": "I. Trabucchi, A. Mudadu, G. Tiberti, A. Conforti, G. Plizzari, R. Winterberg, Structural behavior of precast tunnel segments reinforced by macro-synthetic fibers during temporary loading phases, in: Fibre Reinforced Concrete: Improvements and Innovations II, BEFIB 2021, RILEM Bookseries vol. 36, Springer, Cham, 2022, pp. 714-726, doi:10.1007/978-3-030-83719-8_61",
+   "case": "Hybrid-B1",
+   "section": {
+    "b_mm": 1100.0,
+    "h_mm": 200.0
+   },
+   "segment": {
+    "internal_diameter_mm": 3500.0,
+    "thickness_mm": 200
+   },
+   "test": {
+    "span_mm": 1600.0,
+    "loading_in_model": "three_point",
+    "load_application": "electro-mechanical actuator 500 kN through a stiff steel girder onto two steel plates",
+    "load_across_width": "discrete plates, 2 contact(s)",
+    "supports": "two supports continuous on the entire segment width"
+   },
+   "localization_length_Lp_mm": [
+    200.0
+   ],
+   "reinforcement": [
+    {
+     "layer": 1,
+     "position": "bottom (tension)",
+     "depth_from_top_mm": 161.0,
+     "alpha_d_over_h": 0.805,
+     "rho_As_over_bh": 0.0009139178629,
+     "bar_count_reported": 4,
+     "bar_diameter_mm": 8.0,
+     "bar_material": "steel",
+     "bar_designation": "4 x 8 mm",
+     "bar_count_implied_by_model_rho": 4.0
+    },
+    {
+     "layer": 2,
+     "position": "top",
+     "depth_from_top_mm": 39.0,
+     "alpha_d_over_h": 0.195,
+     "rho_As_over_bh": 0.0009139178629,
+     "bar_count_reported": 4,
+     "bar_diameter_mm": 8.0,
+     "bar_material": "steel",
+     "bar_designation": "4 x 8 mm",
+     "bar_count_implied_by_model_rho": 4.0
+    }
+   ],
+   "drawing": {
+    "bar_x_centres_from_left_edge_mm": [
+     52,
+     120,
+     980,
+     1048
+    ],
+    "bar_centre_from_each_face_mm": 39,
+    "bar_diameter_mm": 8,
+    "stirrup_diameter_mm": 6,
+    "closed_links_enclose_bar_columns": [
+     [
+      0,
+      1
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    "stirrup_spacing_mm": 200,
+    "note": "bar centres as drawn in the source paper; the model places the layers at depth_from_top_mm"
+   },
+   "source_reported": {
+    "fc_MPa": null,
+    "fc_basis": null,
+    "fiber_material": "PP",
+    "fiber_dosage_kg_m3": 8.0,
+    "Vf_percent": null,
+    "rho_reported_percent": 0.091,
+    "rho_model_percent": 0.091
+   }
+  }
+ ],
+ "notes": [
+  "Drawing of the section; geometry as in sections/<case>.json."
+ ]
+}

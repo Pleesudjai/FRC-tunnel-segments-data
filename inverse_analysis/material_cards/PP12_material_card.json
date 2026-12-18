@@ -1,0 +1,100 @@
+{
+ "mixture": "PP12",
+ "source": "D. Patel, C. Pleesudjai, V. Bui, P. Pridemore, S. Schaef, B. Mobasher, Mechanical response of precast tunnel segments with steel and synthetic macro-fibers, Cement and Concrete Composites 144 (2023) 105303, doi:10.1016/j.cemconcomp.2023.105303",
+ "obtained_by": "inverse analysis of the average ASTM C1609 load-deflection response of four prisms",
+ "E_MPa": 20000.0,
+ "eps_cr": 7e-05,
+ "sigma_cr_MPa": 1.4,
+ "tension": {
+  "model": "quadrilinear",
+  "beta": [
+   0.0,
+   1.0,
+   11.4752,
+   128.936,
+   890.0,
+   972.432,
+   4000.0
+  ],
+  "mu": [
+   0.0,
+   1.0,
+   0.528028,
+   1.02327,
+   0.1,
+   0.0,
+   0.0
+  ],
+  "eta": [
+   1.0,
+   -0.04505613257980754,
+   0.004216232138722023,
+   -0.0012131305645780117,
+   -0.0012131211180124223,
+   0.0
+  ],
+  "note": "beta = eps/eps_cr, mu = sigma/sigma_cr; breakpoints beta_2, beta_3, beta_4 are entries 3 to 5; the law then falls to zero and the last entry is the end of the model domain",
+  "stress_strain_points": {
+   "strain": [
+    0.0,
+    7e-05,
+    0.0008032674999999987,
+    0.009025512820512822,
+    0.062299999999999994,
+    0.06807021920621269,
+    0.27999999999999997
+   ],
+   "stress_MPa": [
+    0.0,
+    1.4,
+    0.7392392067990858,
+    1.4325727669232822,
+    0.13999999999999999,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "compression": {
+  "model": "bilinear, elastic-plastic",
+  "omega": [
+   0.0,
+   22.6439,
+   71.4286
+  ],
+  "mu_c": [
+   0.0,
+   39.6429,
+   39.6429
+  ],
+  "gamma": 1.7507099042126135,
+  "lambda_cu": 71.4286,
+  "stress_strain_points": {
+   "strain": [
+    0.0,
+    0.0015850707466999998,
+    0.0050000000001
+   ],
+   "stress_MPa": [
+    0.0,
+    55.499999989810604,
+    55.499999989810604
+   ]
+  }
+ },
+ "localization_length": {
+  "ASTM_C1609_mm": 150.0,
+  "full_scale_mm": [
+   190.0,
+   95.0
+  ],
+  "full_scale_law": "Lp grows from 0 at first cracking to 190 mm, then recovers to 95 mm (exp_beta law from the valley, t0 = 0.239; stations released from the zone reload on the secant)"
+ },
+ "same_card_in_full_scale_run": true,
+ "beam": {
+  "b_mm": 150.0,
+  "h_mm": 150.0,
+  "span_mm": 450.0,
+  "loading": "four_point"
+ }
+}

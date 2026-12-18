@@ -1,0 +1,92 @@
+{
+ "case_key": "Hos_7G5_BS",
+ "study": "S.M. Hosseini, S. Mousa, H.M. Mohamed, B. Benmokrane, Structural behavior of precast reinforced concrete tunnel segments with glass fiber-reinforced polymer bars and ties under bending load, ACI Structural Journal 119(1) (2022) 307-319, doi:10.14359/51734143",
+ "case": "7G#5 (GFRP), bar law with bond slip",
+ "section": {
+  "b_mm": 1500.0,
+  "h_mm": 250.0
+ },
+ "segment": {
+  "internal_diameter_mm": 6500.0,
+  "thickness_mm": 250
+ },
+ "test": {
+  "span_mm": 2400.0,
+  "loading_in_model": "three_point",
+  "load_application": "MTS machine 11400 kN through a spreader beam",
+  "load_across_width": "line, 1 contact(s)",
+  "supports": "cylindrical supports with PTFE sheets free to rotate and move"
+ },
+ "localization_length_Lp_mm": [
+  250.0
+ ],
+ "reinforcement": [
+  {
+   "layer": 1,
+   "position": "bottom (tension)",
+   "depth_from_top_mm": 195.0,
+   "alpha_d_over_h": 0.78,
+   "rho_As_over_bh": 0.003714666667,
+   "bar_count_reported": 7,
+   "bar_diameter_mm": 15.0,
+   "bar_material": "GFRP",
+   "bar_designation": "7 x 15 mm GFRP",
+   "bar_count_implied_by_model_rho": 7.88
+  },
+  {
+   "layer": 2,
+   "position": "top",
+   "depth_from_top_mm": 55.0,
+   "alpha_d_over_h": 0.22,
+   "rho_As_over_bh": 0.003714666667,
+   "bar_count_reported": 7,
+   "bar_diameter_mm": 15.0,
+   "bar_material": "GFRP",
+   "bar_designation": "7 x 15 mm GFRP",
+   "bar_count_implied_by_model_rho": 7.88
+  }
+ ],
+ "drawing": {
+  "bar_x_centres_from_left_edge_mm": [
+   70,
+   250,
+   500,
+   750,
+   1000,
+   1250,
+   1430
+  ],
+  "bar_centre_from_each_face_mm": 55,
+  "bar_diameter_mm": 15.0,
+  "stirrup_diameter_mm": 13,
+  "closed_links_enclose_bar_columns": [
+   [
+    0,
+    6
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    6,
+    6
+   ]
+  ],
+  "stirrup_spacing_mm": 200,
+  "note": "bar centres as drawn in the source paper; the model places the layers at depth_from_top_mm"
+ },
+ "source_reported": {
+  "fc_MPa": 53.0,
+  "fc_basis": null,
+  "fiber_material": null,
+  "fiber_dosage_kg_m3": null,
+  "Vf_percent": null,
+  "rho_reported_percent": 0.33,
+  "rho_model_percent": 0.33
+ }
+}

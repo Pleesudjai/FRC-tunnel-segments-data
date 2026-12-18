@@ -1,0 +1,79 @@
+{
+ "figure": "Figure 4",
+ "panel": "",
+ "title": "Quadrilinear tensile stress-strain law of each mixture",
+ "x_axis": "Tensile strain, mm/mm",
+ "y_axis": "Tensile stress, MPa",
+ "series": [
+  {
+   "name": "ST50 tensile law",
+   "role": "material_law",
+   "x": [
+    0.0,
+    7.8e-05,
+    0.00039,
+    0.0039,
+    0.05382
+   ],
+   "y": [
+    0.0,
+    2.6864549400000004,
+    1.5850084145999999,
+    1.477550217,
+    1.0208528772
+   ],
+   "x_unit": "mm/mm",
+   "y_unit": "MPa",
+   "plot_offset_x": 0.0,
+   "parameters": "inverse_analysis/material_cards/ST50_material_card.json"
+  },
+  {
+   "name": "PP14 tensile law",
+   "role": "material_law",
+   "x": [
+    0.0,
+    6.558481451e-05,
+    0.00049132798205352,
+    0.013373530696363121,
+    0.048341517418288835
+   ],
+   "y": [
+    0.0,
+    2.735814394715885,
+    0.854326440109903,
+    2.1306604580479154,
+    0.44645755107368523
+   ],
+   "x_unit": "mm/mm",
+   "y_unit": "MPa",
+   "plot_offset_x": 0.01,
+   "parameters": "inverse_analysis/material_cards/PP14_material_card.json"
+  },
+  {
+   "name": "PP12 tensile law",
+   "role": "material_law",
+   "x": [
+    0.0,
+    7e-05,
+    0.0008032639999999998,
+    0.00902552,
+    0.062299999999999994
+   ],
+   "y": [
+    0.0,
+    1.4,
+    0.7392392,
+    1.4325779999999997,
+    0.13999999999999999
+   ],
+   "x_unit": "mm/mm",
+   "y_unit": "MPa",
+   "plot_offset_x": 0.02,
+   "parameters": "inverse_analysis/material_cards/PP12_material_card.json"
+  }
+ ],
+ "notes": [
+  "Breakpoints 0, first crack, beta_2, beta_3, beta_4 of the Table 1 cards. In the figure the PP14 and PP12 laws are drawn shifted by plot_offset_x along the strain axis for legibility; x here is unshifted.",
+  "The two insets are schematic stress distributions, no data."
+ ]
+}

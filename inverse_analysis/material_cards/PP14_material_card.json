@@ -1,0 +1,100 @@
+{
+ "mixture": "PP14",
+ "source": "D. Patel, C. Pleesudjai, V. Bui, P. Pridemore, S. Schaef, B. Mobasher, Mechanical response of precast tunnel segments with steel and synthetic macro-fibers, Cement and Concrete Composites 144 (2023) 105303, doi:10.1016/j.cemconcomp.2023.105303",
+ "obtained_by": "inverse analysis of the average ASTM C1609 load-deflection response of four prisms",
+ "E_MPa": 41714.14397,
+ "eps_cr": 6.558481451e-05,
+ "sigma_cr_MPa": 2.735814394715885,
+ "tension": {
+  "model": "quadrilinear",
+  "beta": [
+   0.0,
+   1.0,
+   7.49149,
+   203.912,
+   737.084,
+   878.42,
+   4000.0
+  ],
+  "mu": [
+   0.0,
+   1.0,
+   0.312275,
+   0.778803,
+   0.16319,
+   0.0,
+   0.0
+  ],
+  "eta": [
+   1.0,
+   -0.10594254939929044,
+   0.0023751491124832124,
+   -0.0011546236486537178,
+   -0.001154624441048282,
+   0.0
+  ],
+  "note": "beta = eps/eps_cr, mu = sigma/sigma_cr; breakpoints beta_2, beta_3, beta_4 are entries 3 to 5; the law then falls to zero and the last entry is the end of the model domain",
+  "stress_strain_points": {
+   "strain": [
+    0.0,
+    6.558481451386091e-05,
+    0.0004913278079558109,
+    0.013373517505439346,
+    0.04834150267117686,
+    0.05761103322157711,
+    0.26233925805544367
+   ],
+   "stress_MPa": [
+    0.0,
+    2.7358143948824,
+    0.8543252065782565,
+    2.1306601356731028,
+    0.446458597423836,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "compression": {
+  "model": "bilinear, elastic-plastic",
+  "omega": [
+   0.0,
+   24.2552,
+   76.2372
+  ],
+  "mu_c": [
+   0.0,
+   20.2283,
+   20.2283
+  ],
+  "gamma": 0.8339778686632145,
+  "lambda_cu": 76.2372,
+  "stress_strain_points": {
+   "strain": [
+    0.0,
+    0.0015907724949600001,
+    0.00499999999968
+   ],
+   "stress_MPa": [
+    0.0,
+    55.34099999652867,
+    55.34099999652867
+   ]
+  }
+ },
+ "localization_length": {
+  "ASTM_C1609_mm": 150.0,
+  "full_scale_mm": [
+   190.0,
+   91.0
+  ],
+  "full_scale_law": "Lp grows from 0 at first cracking to 190 mm, then recovers to 91 mm (exp_beta law from the valley, t0 = 0.137; stations released from the zone reload on the secant)"
+ },
+ "same_card_in_full_scale_run": true,
+ "beam": {
+  "b_mm": 150.0,
+  "h_mm": 150.0,
+  "span_mm": 450.0,
+  "loading": "four_point"
+ }
+}

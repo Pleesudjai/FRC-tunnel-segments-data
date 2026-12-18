@@ -1,0 +1,34 @@
+{
+ "case_key": "Mob2019_ST50",
+ "study": "D. Patel, C. Pleesudjai, V. Bui, P. Pridemore, S. Schaef, B. Mobasher, Mechanical response of precast tunnel segments with steel and synthetic macro-fibers, Cement and Concrete Composites 144 (2023) 105303, doi:10.1016/j.cemconcomp.2023.105303",
+ "case": "ST50",
+ "section": {
+  "b_mm": 1220.0,
+  "h_mm": 190.0
+ },
+ "segment": {
+  "internal_diameter_mm": null,
+  "thickness_mm": 190
+ },
+ "test": {
+  "span_mm": 990.0,
+  "loading_in_model": "three_point",
+  "load_application": "two hydraulic cylinders on one steel spreader beam at midspan",
+  "load_across_width": "line, 1 contact(s)",
+  "supports": "two supports; type not stated"
+ },
+ "localization_length_Lp_mm": [
+  190.0,
+  129.0
+ ],
+ "reinforcement": [],
+ "source_reported": {
+  "fc_MPa": null,
+  "fc_basis": null,
+  "fiber_material": "steel",
+  "fiber_dosage_kg_m3": 29.6,
+  "Vf_percent": 0.38,
+  "rho_reported_percent": 0.0,
+  "rho_model_percent": 0.0
+ }
+}

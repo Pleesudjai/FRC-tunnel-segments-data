@@ -1,0 +1,59 @@
+{
+ "case_key": "Car2011_RC",
+ "study": "A. Caratelli, A. Meda, Z. Rinaldi, P. Romualdi, Structural behaviour of precast tunnel segments in fiber reinforced concrete, Tunnelling and Underground Space Technology 26(2) (2011) 284-291, doi:10.1016/j.tust.2010.10.003",
+ "case": "RC",
+ "section": {
+  "b_mm": 1500.0,
+  "h_mm": 200.0
+ },
+ "segment": {
+  "internal_diameter_mm": 5600.0,
+  "thickness_mm": 200
+ },
+ "test": {
+  "span_mm": 2040.0,
+  "loading_in_model": "three_point",
+  "load_application": "electromechanical jack 1000 kN through a frame system",
+  "load_across_width": "discrete plates, 4 contact(s)",
+  "supports": "hinge supports"
+ },
+ "localization_length_Lp_mm": [
+  100.0
+ ],
+ "reinforcement": [
+  {
+   "layer": 1,
+   "position": "bottom (tension)",
+   "depth_from_top_mm": 155.0,
+   "alpha_d_over_h": 0.775,
+   "rho_As_over_bh": 0.002680825731,
+   "bar_count_reported": 8,
+   "bar_diameter_mm": 8.0,
+   "bar_material": "steel",
+   "bar_designation": "8 mm @ 200 mm",
+   "bar_count_implied_by_model_rho": 16.0
+  },
+  {
+   "layer": 2,
+   "position": "top",
+   "depth_from_top_mm": 45.0,
+   "alpha_d_over_h": 0.225,
+   "rho_As_over_bh": 0.002680825731,
+   "bar_count_reported": 8,
+   "bar_diameter_mm": 8.0,
+   "bar_material": "steel",
+   "bar_designation": "8 mm @ 200 mm",
+   "bar_count_implied_by_model_rho": 16.0
+  }
+ ],
+ "source_reported": {
+  "fc_MPa": 50.0,
+  "fc_basis": "cube",
+  "fiber_material": null,
+  "fiber_dosage_kg_m3": null,
+  "Vf_percent": null,
+  "rho_reported_percent": 0.134,
+  "rho_model_percent": 0.268
+ },
+ "note": "The model carries 16 bars of 8 mm as drawn in the rebar mesh figure of the source; the model reinforcement ratio 0.268% differs from 0.134% obtained from the bar count read in the text."
+}

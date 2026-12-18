@@ -1,0 +1,33 @@
+{
+ "case_key": "Car2011_FRC",
+ "study": "A. Caratelli, A. Meda, Z. Rinaldi, P. Romualdi, Structural behaviour of precast tunnel segments in fiber reinforced concrete, Tunnelling and Underground Space Technology 26(2) (2011) 284-291, doi:10.1016/j.tust.2010.10.003",
+ "case": "FRC",
+ "section": {
+  "b_mm": 1500.0,
+  "h_mm": 200.0
+ },
+ "segment": {
+  "internal_diameter_mm": 5600.0,
+  "thickness_mm": 200
+ },
+ "test": {
+  "span_mm": 2040.0,
+  "loading_in_model": "three_point",
+  "load_application": "electromechanical jack 1000 kN through a frame system",
+  "load_across_width": "discrete plates, 4 contact(s)",
+  "supports": "hinge supports"
+ },
+ "localization_length_Lp_mm": [
+  200.0
+ ],
+ "reinforcement": [],
+ "source_reported": {
+  "fc_MPa": 75.0,
+  "fc_basis": "cube",
+  "fiber_material": "steel",
+  "fiber_dosage_kg_m3": 40.0,
+  "Vf_percent": 0.51,
+  "rho_reported_percent": 0.0,
+  "rho_model_percent": 0.0
+ }
+}

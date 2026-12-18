@@ -1,0 +1,100 @@
+{
+ "mixture": "ST50",
+ "source": "D. Patel, C. Pleesudjai, V. Bui, P. Pridemore, S. Schaef, B. Mobasher, Mechanical response of precast tunnel segments with steel and synthetic macro-fibers, Cement and Concrete Composites 144 (2023) 105303, doi:10.1016/j.cemconcomp.2023.105303",
+ "obtained_by": "inverse analysis of the average ASTM C1609 load-deflection response of four prisms",
+ "E_MPa": 34441.73,
+ "eps_cr": 7.8e-05,
+ "sigma_cr_MPa": 2.6864549400000004,
+ "tension": {
+  "model": "quadrilinear",
+  "beta": [
+   0.0,
+   1.0,
+   5.0,
+   50.0,
+   690.0,
+   2120.59,
+   4000.0
+  ],
+  "mu": [
+   0.0,
+   1.0,
+   0.59,
+   0.55,
+   0.38,
+   0.0,
+   0.0
+  ],
+  "eta": [
+   1.0,
+   -0.10250000000000001,
+   -0.0008888888888888872,
+   -0.0002656250000000001,
+   -0.0002656246723379864,
+   0.0
+  ],
+  "note": "beta = eps/eps_cr, mu = sigma/sigma_cr; breakpoints beta_2, beta_3, beta_4 are entries 3 to 5; the law then falls to zero and the last entry is the end of the model domain",
+  "stress_strain_points": {
+   "strain": [
+    0.0,
+    7.8e-05,
+    0.00039,
+    0.0039,
+    0.05382,
+    0.1654058823529411,
+    0.312
+   ],
+   "stress_MPa": [
+    0.0,
+    2.6864549400000004,
+    1.5850084146,
+    1.4775502170000003,
+    1.0208528772,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "compression": {
+  "model": "bilinear, elastic-plastic",
+  "omega": [
+   0.0,
+   19.9892,
+   64.1026
+  ],
+  "mu_c": [
+   0.0,
+   19.7893,
+   19.7893
+  ],
+  "gamma": 0.9899995997838833,
+  "lambda_cu": 64.1026,
+  "stress_strain_points": {
+   "strain": [
+    0.0,
+    0.0015591551297399998,
+    0.0049999999997999995
+   ],
+   "stress_MPa": [
+    0.0,
+    53.16300000655386,
+    53.16300000655386
+   ]
+  }
+ },
+ "localization_length": {
+  "ASTM_C1609_mm": 150.0,
+  "full_scale_mm": [
+   190.0,
+   129.0
+  ],
+  "full_scale_law": "Lp grows from 0 at first cracking to 190 mm, then recovers to 129 mm (exp_beta law from the valley, t0 = 0.1; stations released from the zone reload on the secant)"
+ },
+ "same_card_in_full_scale_run": true,
+ "beam": {
+  "b_mm": 150.0,
+  "h_mm": 150.0,
+  "span_mm": 450.0,
+  "loading": "four_point"
+ }
+}

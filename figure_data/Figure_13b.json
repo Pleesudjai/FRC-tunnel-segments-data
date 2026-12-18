@@ -1,0 +1,9 @@
+{
+ "figure": "Figure 13",
+ "panel": "b",
+ "title": "Member bond model of 7G#5, Segment between two cracks",
+ "schematic": true,
+ "notes": [
+  "Free-body schematic of the member bond model, no plotted data. Half span L/2 = 1200 mm; geometry in sections/Hos_7G5_BS.json."
+ ]
+}

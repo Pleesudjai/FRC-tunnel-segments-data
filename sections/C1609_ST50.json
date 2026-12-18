@@ -1,0 +1,18 @@
+{
+ "case_key": "C1609_ST50",
+ "study": "D. Patel, C. Pleesudjai, V. Bui, P. Pridemore, S. Schaef, B. Mobasher, Mechanical response of precast tunnel segments with steel and synthetic macro-fibers, Cement and Concrete Composites 144 (2023) 105303, doi:10.1016/j.cemconcomp.2023.105303",
+ "case": "ST50 ASTM C1609 prism",
+ "section": {
+  "b_mm": 150.0,
+  "h_mm": 150.0
+ },
+ "test": {
+  "span_mm": 450.0,
+  "loading_in_model": "four_point",
+  "load_points": "third points, 150 mm apart"
+ },
+ "localization_length_Lp_mm": [
+  150.0
+ ],
+ "reinforcement": []
+}

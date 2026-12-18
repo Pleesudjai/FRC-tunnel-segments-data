@@ -1,0 +1,94 @@
+{
+ "figure": "Figure 11",
+ "panel": "a",
+ "title": "Cross section with the bar chords and closed links",
+ "sections": [
+  {
+   "case_key": "Con2017_HYB",
+   "study": "A. Conforti, G. Tiberti, G.A. Plizzari, A. Caratelli, A. Meda, Precast tunnel segments reinforced by macro-synthetic fibers, Tunnelling and Underground Space Technology 63 (2017) 1-11, doi:10.1016/j.tust.2016.12.005",
+   "case": "hybrid, with rebar",
+   "section": {
+    "b_mm": 1200.0,
+    "h_mm": 250.0
+   },
+   "segment": {
+    "internal_diameter_mm": 3200.0,
+    "thickness_mm": 250
+   },
+   "test": {
+    "span_mm": 1200.0,
+    "loading_in_model": "three_point",
+    "load_application": "electro-mechanical screw jack 1000 kN onto 1+1 steel plates",
+    "load_across_width": "discrete plates, 2 contact(s)",
+    "supports": "two supports continuous on the entire segment width"
+   },
+   "localization_length_Lp_mm": [
+    125.0,
+    250.0
+   ],
+   "reinforcement": [
+    {
+     "layer": 1,
+     "position": "bottom (tension)",
+     "depth_from_top_mm": 210.0,
+     "alpha_d_over_h": 0.84,
+     "rho_As_over_bh": 0.001570796327,
+     "bar_count_reported": 6,
+     "bar_diameter_mm": 10.0,
+     "bar_material": "steel",
+     "bar_designation": "6 x 10 mm",
+     "bar_count_implied_by_model_rho": 6.0
+    },
+    {
+     "layer": 2,
+     "position": "top",
+     "depth_from_top_mm": 40.0,
+     "alpha_d_over_h": 0.16,
+     "rho_As_over_bh": 0.001570796327,
+     "bar_count_reported": 6,
+     "bar_diameter_mm": 10.0,
+     "bar_material": "steel",
+     "bar_designation": "6 x 10 mm",
+     "bar_count_implied_by_model_rho": 6.0
+    }
+   ],
+   "drawing": {
+    "bar_x_centres_from_left_edge_mm": [
+     40,
+     125,
+     210,
+     990,
+     1075,
+     1160
+    ],
+    "bar_centre_from_each_face_mm": 40,
+    "bar_diameter_mm": 10,
+    "stirrup_diameter_mm": 8,
+    "closed_links_enclose_bar_columns": [
+     [
+      0,
+      2
+     ],
+     [
+      3,
+      5
+     ]
+    ],
+    "stirrup_spacing_mm": 200,
+    "note": "bar centres as drawn in the source paper; the model places the layers at depth_from_top_mm"
+   },
+   "source_reported": {
+    "fc_MPa": 50.0,
+    "fc_basis": "cylinder",
+    "fiber_material": "PP",
+    "fiber_dosage_kg_m3": 10.0,
+    "Vf_percent": 1.1,
+    "rho_reported_percent": 0.157,
+    "rho_model_percent": 0.157
+   }
+  }
+ ],
+ "notes": [
+  "Drawing of the section; geometry as in sections/<case>.json."
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "case_key": "Con2017_RC",
+ "study": "A. Conforti, G. Tiberti, G.A. Plizzari, A. Caratelli, A. Meda, Precast tunnel segments reinforced by macro-synthetic fibers, Tunnelling and Underground Space Technology 63 (2017) 1-11, doi:10.1016/j.tust.2016.12.005",
+ "case": "RC",
+ "section": {
+  "b_mm": 1200.0,
+  "h_mm": 250.0
+ },
+ "segment": {
+  "internal_diameter_mm": 3200.0,
+  "thickness_mm": 250
+ },
+ "test": {
+  "span_mm": 1200.0,
+  "loading_in_model": "three_point",
+  "load_application": "electro-mechanical screw jack 1000 kN onto 1+1 steel plates",
+  "load_across_width": "discrete plates, 2 contact(s)",
+  "supports": "two supports continuous on the entire segment width"
+ },
+ "localization_length_Lp_mm": [
+  250.0
+ ],
+ "reinforcement": [
+  {
+   "layer": 1,
+   "position": "bottom (tension)",
+   "depth_from_top_mm": 210.0,
+   "alpha_d_over_h": 0.84,
+   "rho_As_over_bh": 0.001832595715,
+   "bar_count_reported": 7,
+   "bar_diameter_mm": 10.0,
+   "bar_material": "steel",
+   "bar_designation": "7 x 10 mm",
+   "bar_count_implied_by_model_rho": 7.0
+  },
+  {
+   "layer": 2,
+   "position": "top",
+   "depth_from_top_mm": 40.0,
+   "alpha_d_over_h": 0.16,
+   "rho_As_over_bh": 0.001832595715,
+   "bar_count_reported": 7,
+   "bar_diameter_mm": 10.0,
+   "bar_material": "steel",
+   "bar_designation": "7 x 10 mm",
+   "bar_count_implied_by_model_rho": 7.0
+  }
+ ],
+ "source_reported": {
+  "fc_MPa": 48.2,
+  "fc_basis": "cylinder",
+  "fiber_material": null,
+  "fiber_dosage_kg_m3": null,
+  "Vf_percent": null,
+  "rho_reported_percent": 0.183,
+  "rho_model_percent": 0.183
+ }
+}
