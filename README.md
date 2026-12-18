@@ -31,8 +31,35 @@ Three mixtures are included, ST50 with steel fibers at 29.6 kg/m³, PP12 with po
 - Material parameters of each mixture from the ASTM C1609 inverse analysis, the elastic modulus E, the first cracking strain εcr, and the normalized breakpoints of the quadrilinear tension law and the bilinear compression law
 - Simulated load-deflection and load against crack width responses of the beams and the full-scale segments
 
-The data of the other validation programs in the paper belong to their original authors and are not redistributed here. Those data are available from the cited sources.
+### 4. Plot data of every figure in the paper (JSON)
+- One JSON file per figure panel, holding the experimental and the simulated curves exactly as plotted, with units
+- The material parameters and the section used for each simulated curve
+- Experimental curves of other programs are digitized from the published figures of the cited sources and are marked with their source. The original data belong to those authors
+
+### 5. Material parameters and sections of all validation cases
+- One table (CSV) of the tension and compression parameters of every validation case in the paper, E, εcr, μ, β and η
+- Section geometry and reinforcement layout of every case (JSON), number, diameter and position of the bars
+
+### 6. Data dictionary
+- Units, column meanings, sign convention and gauge lengths of every file
+
+## Model access (MCP server and API)
+
+The multilinear moment-curvature model used in this work can be run through the hosted Lab Brain service of the Mobasher group.
+
+- MCP server, https://www.research-diffusion.com/mcp
+- API, https://www.research-diffusion.com/api/
+
+Access requires an API key. Keys are issued on request by email to cpleesud@asu.edu.
+
+## DOI
+
+A permanent DOI for this dataset will be issued through Zenodo when the data are released.
+
+## License
+
+The data are released under the Creative Commons Attribution 4.0 International license (CC BY 4.0), see LICENSE. Data digitized from other publications remain subject to the terms of their sources.
 
 ## Citation
 
-Please cite the paper above and Patel et al. (2023) when using these data.
+Please cite the paper above and Patel et al. (2023) when using these data. A citation entry is given in CITATION.cff.

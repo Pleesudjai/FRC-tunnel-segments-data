@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the paper and Patel et al. (2023)."
+title: "Data for: Analytical Solutions for the Flexural Response of Fiber Reinforced Concrete Precast Tunnel Lining Segments"
+type: dataset
+authors:
+  - family-names: Pleesudjai
+    given-names: Chidchanok
+    affiliation: Arizona State University
+  - family-names: Patel
+    given-names: Devansh
+    affiliation: Arizona State University
+  - family-names: Mobasher
+    given-names: Barzin
+    affiliation: Arizona State University
+license: CC-BY-4.0
+repository-code: "https://github.com/Pleesudjai/FRC-tunnel-segments-data"
+references:
+  - type: article
+    title: "Patel et al. (2023)"
+    doi: "10.1016/j.cemconcomp.2023.105303"
