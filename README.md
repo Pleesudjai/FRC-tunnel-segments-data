@@ -6,6 +6,8 @@ Data supporting the paper
 Chidchanok Pleesudjai, Devansh Patel, Barzin Mobasher
 School of Sustainable Engineering and the Built Environment, Arizona State University
 
+Contact, Chidchanok Pleesudjai, cpleesud@asu.edu
+
 ## Status
 
 The data will be available in this repository after the paper is accepted.
@@ -47,13 +49,13 @@ Three mixtures are included, ST50 with steel fibers at 29.6 kg/m³, PP12 with po
 
 The multilinear moment-curvature model used in this work is the public package hrc-moment-curvature-py of Research Diffusion, the hosted model service of the Mobasher group. The package returns the closed-form moment-curvature relationship of a hybrid reinforced concrete section with multilinear tension and compression laws and any number of reinforcement bar layers.
 
-- Website, https://www.research-diffusion.com/run.html
+- Website, https://www.research-diffusion.com (Model 04)
 - MCP server, https://www.research-diffusion.com/mcp
 - API, https://www.research-diffusion.com/api/
 
-![Public packages of Research Diffusion, including the multilinear moment-curvature model hrc-moment-curvature-py](images/research_diffusion_public_models.png)
+![Model 04 of Research Diffusion, the moment-curvature relationship of a hybrid reinforced concrete section, verified and public](images/research_diffusion_moment_curvature.png)
 
-Access to the MCP server and the API requires an API key. Keys are issued on request by email to cpleesud@asu.edu.
+Access to the MCP server and the API requires an API key. Keys are issued on request by email to Chidchanok Pleesudjai, cpleesud@asu.edu.
 
 ## DOI
 
